@@ -1,0 +1,8 @@
+command_id: DA18.2AF118.221940|fc=1,c=14,f=2023-
+test_cases:
+- expected_values:
+    COLORADO_TFT: 10
+  response: 142AF1180462194032
+- expected_values:
+    COLORADO_TFT: 80
+  response: 142AF1180462194078
