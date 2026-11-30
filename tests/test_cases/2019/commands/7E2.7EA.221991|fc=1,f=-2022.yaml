@@ -7,6 +7,9 @@ test_cases:
     COLORADO_TC_SLIP_VSS: 64.875
   response: 7EA056219910207
 - expected_values:
+    COLORADO_TC_SLIP_VSS: 222.875
+  response: 7EA0562199106F7
+- expected_values:
     COLORADO_TC_SLIP_VSS: -3.125
   response: 7EA05621991FFE7
 - expected_values:
