@@ -13,6 +13,9 @@ test_cases:
     COLORADO_GEAR: D2
   response: 142AF11804621B3005
 - expected_values:
+    COLORADO_GEAR: D3
+  response: 142AF11804621B3006
+- expected_values:
     COLORADO_GEAR: D4
   response: 142AF11804621B3007
 - expected_values:

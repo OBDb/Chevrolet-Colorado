@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.220042|f=-2022
 test_cases:
 - expected_values:
-    COLORADO_M_CTRL_MODULE_V: 14.186
-  response: 7E805620042376A
+    COLORADO_M_CTRL_MODULE_V: 12.718
+  response: 7E80562004231AE
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.103
+  response: '7E8056200423717'
 - expected_values:
     COLORADO_M_CTRL_MODULE_V: 14.569
   response: 7E80562004238E9

@@ -10,5 +10,5 @@ test_cases:
     COLORADO_TP_RL_241: 255.75
   response: 641056250080FFC
 - expected_values:
-    COLORADO_TP_RL_241: 258.5
-  response: '641056250081028'
+    COLORADO_TP_RL_241: 291.5
+  response: '641056250081238'
