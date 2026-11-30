@@ -8,3 +8,6 @@ test_cases:
   response: |-
     7E80462135F15
     7E803410D4C
+- expected_values:
+    COLORADO_MIL_CAUSE: 151
+  response: 7E80462135F97

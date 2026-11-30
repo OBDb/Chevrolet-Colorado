@@ -4,8 +4,8 @@ test_cases:
     COLORADO_TRANS_ISS: 0
   response: 7EA056219410000
 - expected_values:
-    COLORADO_TRANS_ISS: 3258.75
-  response: 7EA0562194132EB
+    COLORADO_TRANS_ISS: 2301.75
+  response: 7EA0562194123F7
 - expected_values:
     COLORADO_TRANS_ISS: 5279.75
   response: 7EA05621941527F

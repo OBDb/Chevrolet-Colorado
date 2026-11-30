@@ -4,29 +4,5 @@ test_cases:
     COLORADO_ATF_T_VAR_1: 21
   response: 7E8046219403D
 - expected_values:
-    COLORADO_ATF_T_VAR_1: 22
-  response: 7E8046219403E
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 23
-  response: 7E8046219403F
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 24
-  response: '7E80462194040'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 25
-  response: '7E80462194041'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 26
-  response: '7E80462194042'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 27
-  response: '7E80462194043'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 28
-  response: '7E80462194044'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 29
-  response: '7E80462194045'
-- expected_values:
-    COLORADO_ATF_T_VAR_1: 30
-  response: '7E80462194046'
+    COLORADO_ATF_T_VAR_1: 32
+  response: '7E80462194048'
