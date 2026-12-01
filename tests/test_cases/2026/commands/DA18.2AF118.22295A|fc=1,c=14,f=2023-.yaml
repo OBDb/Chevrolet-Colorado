@@ -1,6 +1,12 @@
 command_id: DA18.2AF118.22295A|fc=1,c=14,f=2023-
 test_cases:
 - expected_values:
+    COLORADO_TF_T_FLTED_DA18: 80
+  response: 142AF1180462295A78
+- expected_values:
+    COLORADO_TF_T_FLTED_DA18: 81
+  response: 142AF1180462295A79
+- expected_values:
     COLORADO_TF_T_FLTED_DA18: 82
   response: 142AF1180462295A7A
 - expected_values:
