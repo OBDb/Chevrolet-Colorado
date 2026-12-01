@@ -4,5 +4,5 @@ test_cases:
     COLORADO_TFT: 10
   response: 142AF1180462194032
 - expected_values:
-    COLORADO_TFT: 85
-  response: 142AF118046219407D
+    COLORADO_TFT: 90
+  response: 142AF1180462194082
