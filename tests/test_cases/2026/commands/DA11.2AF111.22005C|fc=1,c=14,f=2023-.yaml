@@ -1,6 +1,9 @@
 command_id: DA11.2AF111.22005C|fc=1,c=14,f=2023-
 test_cases:
 - expected_values:
+    COLORADO_EOT_DA11_2_2: 81
+  response: 142AF1110462005C79
+- expected_values:
     COLORADO_EOT_DA11_2_2: 82
   response: 142AF1110462005C7A
 - expected_values:
