@@ -1,6 +1,9 @@
 command_id: DA11.2AF111.224DC0|fc=1,c=14,f=2023-
 test_cases:
 - expected_values:
+    COLORADO_EO_LIFE_REMAINING_DA11: 14.90196
+  response: 142AF11104624DC026
+- expected_values:
     COLORADO_EO_LIFE_REMAINING_DA11: 16.07843
   response: 142AF11104624DC029
 - expected_values:
