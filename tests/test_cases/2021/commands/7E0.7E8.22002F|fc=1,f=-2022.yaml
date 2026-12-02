@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22002F|fc=1,f=-2022
 test_cases:
 - expected_values:
-    COLORADO_FLI: 7.84314
-  response: 7E80462002F14
+    COLORADO_FLI: 0
+  response: 7E80462002F00
 - expected_values:
     COLORADO_FLI: 87.05882
   response: 7E80462002FDE
