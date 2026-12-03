@@ -1,5 +1,8 @@
 command_id: 241.641.224008|f=-2022
 test_cases:
 - expected_values:
+    COLORADO_TID_RL: 1891092533
+  response: 6410762400870B7C835
+- expected_values:
     COLORADO_TID_RL: 1896727493
   response: 64107624008710DC3C5

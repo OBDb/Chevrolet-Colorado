@@ -1,8 +1,8 @@
 command_id: 241.641.225007|f=-2022
 test_cases:
 - expected_values:
-    COLORADO_TP_RR_241: 211.75
-  response: 641056250070D3C
+    COLORADO_TP_RR_241: 198
+  response: 641056250070C60
 - expected_values:
     COLORADO_TP_RR_241: 225.5
   response: '641056250070E18'
