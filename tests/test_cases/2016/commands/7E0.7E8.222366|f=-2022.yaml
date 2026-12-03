@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222366|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_ACTIVE_GRILLE_SHUTTER_POS: 0
+  response: '7E80462236600'
+- expected_values:
+    COLORADO_ACTIVE_GRILLE_SHUTTER_POS: 16.47059
+  response: 7E8046223662A
+- expected_values:
+    COLORADO_ACTIVE_GRILLE_SHUTTER_POS: 90.98039
+  response: 7E804622366E8
+- expected_values:
+    COLORADO_ACTIVE_GRILLE_SHUTTER_POS: 100
+  response: 7E804622366FF
