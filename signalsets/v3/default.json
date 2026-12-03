@@ -376,15 +376,15 @@
   "signals": [
     {"id": "COLORADO_EOP", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2364"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2017, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2364"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2015, "years": [2017], "from": 2022 },
   "signals": [
     {"id": "COLORADO_ACTIVE_GRILLE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2366"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2017, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2366"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2015, "years": [2017], "from": 2022 },
   "signals": [
     {"id": "COLORADO_ACTIVE_GRILLE_SHUTTER_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "239B"}, "freq": 5, "filter": { "to": 2022 }, "dbgfilter": { "to": 2017, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "239B"}, "freq": 5, "filter": { "to": 2022 }, "dbgfilter": { "to": 2015, "years": [2017], "from": 2022 },
   "signals": [
     {"id": "COLORADO_ACTIVE_GRILLE_COLD_T", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Active grille cold temperature mode"}
   ]},
