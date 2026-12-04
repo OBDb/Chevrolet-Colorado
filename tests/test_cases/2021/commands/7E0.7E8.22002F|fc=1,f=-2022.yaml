@@ -4,5 +4,5 @@ test_cases:
     COLORADO_FLI: 0
   response: 7E80462002F00
 - expected_values:
-    COLORADO_FLI: 87.05882
-  response: 7E80462002FDE
+    COLORADO_FLI: 93.72549
+  response: 7E80462002FEF
