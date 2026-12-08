@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    COLORADO_GEAR_RAT_V2: 42
+  response: 7EA046219A12A
+- expected_values:
+    COLORADO_GEAR_RAT_V2: 64
+  response: 7EA046219A140

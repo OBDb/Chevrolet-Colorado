@@ -1,0 +1,11 @@
+command_id: 7E2.7EA.221942
+test_cases:
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 13.75
+  response: 7EA05621942373D
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 15
+  response: 7EA056219423C7E
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 21.75
+  response: 7EA05621942570A
