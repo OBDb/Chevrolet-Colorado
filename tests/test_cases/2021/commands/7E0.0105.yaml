@@ -10,8 +10,8 @@ test_cases:
     ECT: 104
   response: '7E8 03 41 05 90 '
 - expected_values:
-    ECT: 16
-  response: '7E803410538'
+    ECT: 12
+  response: '7E803410534'
 - expected_values:
     ECT: 83
   response: |-
