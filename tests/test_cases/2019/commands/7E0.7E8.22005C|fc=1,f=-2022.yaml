@@ -4,5 +4,5 @@ test_cases:
     COLORADO_EOT: 14
   response: 7E80462005C36
 - expected_values:
-    COLORADO_EOT: 90
-  response: 7E80462005C82
+    COLORADO_EOT: 92
+  response: 7E80462005C84
