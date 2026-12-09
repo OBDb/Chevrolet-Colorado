@@ -4,5 +4,5 @@ test_cases:
     COLORADO_FLI_DA11: 0
   response: 142AF1110462002F00
 - expected_values:
-    COLORADO_FLI_DA11: 92.94118
-  response: 142AF1110462002FED
+    COLORADO_FLI_DA11: 100
+  response: 142AF1110462002FFF
