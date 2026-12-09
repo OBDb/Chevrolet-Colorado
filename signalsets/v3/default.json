@@ -368,7 +368,7 @@
   "signals": [
     {"id": "COLORADO_FUEL_INJECTION_C1", "path": "Fuel", "fmt": { "len": 16, "max": 65.535, "mul": 10, "div": 10000, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D0"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D0"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017], "from": 2020 },
   "signals": [
     {"id": "COLORADO_IGN_INPUT_ON_OFF_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition input on/off/start"}
   ]},
