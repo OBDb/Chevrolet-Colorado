@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: -184
+  response: 7E805622434574E
+- expected_values:
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 298
+  response: '7E8056224345930'
+- expected_values:
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 495
+  response: 7E80562243459F5
+- expected_values:
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 1244
+  response: 7E8056224345CE2
