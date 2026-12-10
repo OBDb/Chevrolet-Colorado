@@ -1,14 +1,14 @@
 command_id: 7E2.7EA.222862
 test_cases:
 - expected_values:
-    COLORADO_TRANS_P: 7670
-  response: 7EA056228621DF6
+    COLORADO_TRANS_P: 7450
+  response: 7EA056228621D1A
 - expected_values:
     COLORADO_TRANS_P: 7675
   response: 7EA056228621DFB
 - expected_values:
-    COLORADO_TRANS_P: 10266
-  response: 7EA05622862281A
+    COLORADO_TRANS_P: 11264
+  response: 7EA056228622C00
 - expected_values:
-    COLORADO_TRANS_P: 16223
-  response: 7EA056228623F5F
+    COLORADO_TRANS_P: 17645
+  response: 7EA0562286244ED

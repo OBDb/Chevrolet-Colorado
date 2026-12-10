@@ -4,5 +4,8 @@ test_cases:
     COLORADO_IGN_INPUT_ON_OFF_V2: 0
   response: 7E8046220D000
 - expected_values:
+    COLORADO_IGN_INPUT_ON_OFF_V2: 128
+  response: 7E8046220D080
+- expected_values:
     COLORADO_IGN_INPUT_ON_OFF_V2: 192
   response: 7E8046220D0C0
