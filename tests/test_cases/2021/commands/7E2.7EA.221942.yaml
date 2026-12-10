@@ -4,8 +4,8 @@ test_cases:
     COLORADO_OUTPUT_SHFT_SPD_V2: 0
   response: 7EA056219420000
 - expected_values:
-    COLORADO_OUTPUT_SHFT_SPD_V2: 21.75
-  response: 7EA0562194257F9
+    COLORADO_OUTPUT_SHFT_SPD_V2: 7.75
+  response: 7EA056219421FFE
 - expected_values:
     COLORADO_OUTPUT_SHFT_SPD_V2: 25.75
   response: 7EA05621942677E
