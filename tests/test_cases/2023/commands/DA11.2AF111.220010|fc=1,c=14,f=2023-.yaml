@@ -4,6 +4,9 @@ test_cases:
     COLORADO_MAF_DA11: 5.52
   response: 142AF111056200100228
 - expected_values:
+    COLORADO_MAF_DA11: 7.2
+  response: 142AF1110562001002D0
+- expected_values:
     COLORADO_MAF_DA11: 17.04
   response: 142AF1110562001006A8
 - expected_values:
