@@ -14,8 +14,8 @@ test_cases:
     7E803410584
     7E803410D55
 - expected_values:
-    ECT: 95
-  response: '7E803410587'
+    ECT: 107
+  response: '7E803410593'
 - expected_values:
     ECT: 88
   response: |-
