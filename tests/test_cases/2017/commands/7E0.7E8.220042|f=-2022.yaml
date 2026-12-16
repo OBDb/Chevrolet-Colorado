@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220042|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 13.852
+  response: 7E805620042361C
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 13.865
+  response: '7E8056200423629'
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.007
+  response: 7E80562004236B7
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.02
+  response: 7E80562004236C4
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.118
+  response: '7E8056200423726'
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.125
+  response: 7E805620042372D
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.182
+  response: '7E8056200423766'
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.202
+  response: 7E805620042377A
+- expected_values:
+    COLORADO_M_CTRL_MODULE_V: 14.214
+  response: '7E8056200423786'

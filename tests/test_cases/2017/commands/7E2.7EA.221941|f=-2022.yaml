@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.221941|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_TRANS_ISS: 3599.25
+  response: 7EA05621941383D
+- expected_values:
+    COLORADO_TRANS_ISS: 3601
+  response: 7EA056219413844
+- expected_values:
+    COLORADO_TRANS_ISS: 3605
+  response: 7EA056219413854
+- expected_values:
+    COLORADO_TRANS_ISS: 3608.75
+  response: 7EA056219413863
+- expected_values:
+    COLORADO_TRANS_ISS: 3616.25
+  response: 7EA056219413881
+- expected_values:
+    COLORADO_TRANS_ISS: 3618.5
+  response: 7EA05621941388A
+- expected_values:
+    COLORADO_TRANS_ISS: 3620.75
+  response: 7EA056219413893
+- expected_values:
+    COLORADO_TRANS_ISS: 3627.5
+  response: 7EA0562194138AE
+- expected_values:
+    COLORADO_TRANS_ISS: 3634.75
+  response: 7EA0562194138CB

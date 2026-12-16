@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22114B|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_EGR_V: 1.2549
+  response: 7E80462114B40
+- expected_values:
+    COLORADO_EGR_V: 1.27451
+  response: 7E80462114B41
+- expected_values:
+    COLORADO_EGR_V: 1.29412
+  response: 7E80462114B42
+- expected_values:
+    COLORADO_EGR_V: 1.33333
+  response: 7E80462114B44

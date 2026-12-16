@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22328A|fc=1,f=-2022
+test_cases:
+- expected_values:
+    COLORADO_BP_DES: 145.61
+  response: 7E80562328A38E1
+- expected_values:
+    COLORADO_BP_DES: 160.08
+  response: 7E80562328A3E88
+- expected_values:
+    COLORADO_BP_DES: 161.83
+  response: 7E80562328A3F37
+- expected_values:
+    COLORADO_BP_DES: 164.06
+  response: 7E80562328A4016
+- expected_values:
+    COLORADO_BP_DES: 167.06
+  response: 7E80562328A4142
+- expected_values:
+    COLORADO_BP_DES: 167.22
+  response: 7E80562328A4152
+- expected_values:
+    COLORADO_BP_DES: 172.44
+  response: 7E80562328A435C
+- expected_values:
+    COLORADO_BP_DES: 177.54
+  response: 7E80562328A455A
+- expected_values:
+    COLORADO_BP_DES: 178.57
+  response: 7E80562328A45C1
+- expected_values:
+    COLORADO_BP_DES: 179.13
+  response: 7E80562328A45F9

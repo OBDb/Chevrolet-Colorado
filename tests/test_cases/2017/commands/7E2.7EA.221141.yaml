@@ -1,0 +1,17 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    COLORADO_IGN_V_V2: 13.6
+  response: 7EA0462114188
+- expected_values:
+    COLORADO_IGN_V_V2: 13.7
+  response: 7EA0462114189
+- expected_values:
+    COLORADO_IGN_V_V2: 13.8
+  response: 7EA046211418A
+- expected_values:
+    COLORADO_IGN_V_V2: 13.9
+  response: 7EA046211418B
+- expected_values:
+    COLORADO_IGN_V_V2: 14
+  response: 7EA046211418C

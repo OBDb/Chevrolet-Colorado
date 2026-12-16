@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2230AE|fc=1,f=-2022
+test_cases:
+- expected_values:
+    COLORADO_CHARGE_AIR_COOLER_T_SNS_2: 13
+  response: 7E8046230AE35
+- expected_values:
+    COLORADO_CHARGE_AIR_COOLER_T_SNS_2: 14
+  response: 7E8046230AE36
+- expected_values:
+    COLORADO_CHARGE_AIR_COOLER_T_SNS_2: 15
+  response: 7E8046230AE37
