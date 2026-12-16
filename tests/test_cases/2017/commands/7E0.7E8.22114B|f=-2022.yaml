@@ -10,5 +10,20 @@ test_cases:
     COLORADO_EGR_V: 1.29412
   response: 7E80462114B42
 - expected_values:
+    COLORADO_EGR_V: 1.31373
+  response: 7E80462114B43
+- expected_values:
     COLORADO_EGR_V: 1.33333
   response: 7E80462114B44
+- expected_values:
+    COLORADO_EGR_V: 1.39216
+  response: 7E80462114B47
+- expected_values:
+    COLORADO_EGR_V: 1.45098
+  response: 7E80462114B4A
+- expected_values:
+    COLORADO_EGR_V: 1.52941
+  response: 7E80462114B4E
+- expected_values:
+    COLORADO_EGR_V: 1.90196
+  response: 7E80462114B61

@@ -1,32 +1,14 @@
 command_id: 7E0.7E8.220010|fc=1,f=-2022
 test_cases:
 - expected_values:
-    COLORADO_MAF: 44.68
-  response: '7E8056200101174'
+    COLORADO_MAF: 19.78
+  response: 7E80562001007BA
 - expected_values:
-    COLORADO_MAF: 52.57
-  response: '7E8056200101489'
-- expected_values:
-    COLORADO_MAF: 54.43
-  response: '7E8056200101543'
-- expected_values:
-    COLORADO_MAF: 55.56
-  response: 7E80562001015B4
+    COLORADO_MAF: 30.66
+  response: 7E8056200100BFA
 - expected_values:
     COLORADO_MAF: 56.37
   response: '7E8056200101605'
-- expected_values:
-    COLORADO_MAF: 56.89
-  response: '7E8056200101639'
-- expected_values:
-    COLORADO_MAF: 59.67
-  response: 7E805620010174F
-- expected_values:
-    COLORADO_MAF: 59.76
-  response: '7E8056200101758'
-- expected_values:
-    COLORADO_MAF: 61.27
-  response: 7E80562001017EF
 - expected_values:
     COLORADO_MAF: 61.73
   response: 7E805620010181D

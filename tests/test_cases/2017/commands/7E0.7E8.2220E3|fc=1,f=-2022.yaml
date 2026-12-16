@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2220E3|fc=1,f=-2022
 test_cases:
 - expected_values:
-    COLORADO_BP_ACT: 53.55
-  response: 7E8056220E314EB
+    COLORADO_BP_ACT: 6.25
+  response: 7E8056220E30271
 - expected_values:
     COLORADO_BP_ACT: 69.15
   response: 7E8056220E31B03
@@ -10,23 +10,5 @@ test_cases:
     COLORADO_BP_ACT: 71.65
   response: 7E8056220E31BFD
 - expected_values:
-    COLORADO_BP_ACT: 74.35
-  response: 7E8056220E31D0B
-- expected_values:
-    COLORADO_BP_ACT: 76.22
-  response: 7E8056220E31DC6
-- expected_values:
-    COLORADO_BP_ACT: 77.09
-  response: 7E8056220E31E1D
-- expected_values:
-    COLORADO_BP_ACT: 81.89
-  response: 7E8056220E31FFD
-- expected_values:
-    COLORADO_BP_ACT: 86.89
-  response: 7E8056220E321F1
-- expected_values:
     COLORADO_BP_ACT: 87.72
   response: 7E8056220E32244
-- expected_values:
-    COLORADO_BP_ACT: 88.47
-  response: 7E8056220E3228F

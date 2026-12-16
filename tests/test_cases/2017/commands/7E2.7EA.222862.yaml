@@ -1,29 +1,11 @@
 command_id: 7E2.7EA.222862
 test_cases:
 - expected_values:
-    COLORADO_TRANS_P: 7253
-  response: 7EA056228621C55
+    COLORADO_TRANS_P: 6706
+  response: 7EA056228621A32
 - expected_values:
-    COLORADO_TRANS_P: 8256
-  response: 7EA056228622040
-- expected_values:
-    COLORADO_TRANS_P: 8842
-  response: 7EA05622862228A
-- expected_values:
-    COLORADO_TRANS_P: 8895
-  response: 7EA0562286222BF
-- expected_values:
-    COLORADO_TRANS_P: 9434
-  response: 7EA0562286224DA
-- expected_values:
-    COLORADO_TRANS_P: 9541
-  response: 7EA056228622545
-- expected_values:
-    COLORADO_TRANS_P: 10126
-  response: 7EA05622862278E
-- expected_values:
-    COLORADO_TRANS_P: 10354
-  response: 7EA056228622872
+    COLORADO_TRANS_P: 7679
+  response: 7EA056228621DFF
 - expected_values:
     COLORADO_TRANS_P: 10719
   response: 7EA0562286229DF

@@ -1,32 +1,14 @@
 command_id: 7E0.7E8.222434
 test_cases:
 - expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 211
-  response: 7E80562243458D9
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: -22
+  response: 7E80562243457F0
 - expected_values:
     COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 240
   response: 7E80562243458F6
 - expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 272
-  response: '7E8056224345916'
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 274
-  response: '7E8056224345918'
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 290
-  response: '7E8056224345928'
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 309
-  response: 7E805622434593B
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 324
-  response: 7E805622434594A
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 340
-  response: 7E805622434595A
-- expected_values:
-    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 382
-  response: '7E8056224345984'
+    COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 258
+  response: '7E8056224345908'
 - expected_values:
     COLORADO_ECM_AXLE_TQ_DRIVER_REQ: 565
   response: 7E8056224345A3B

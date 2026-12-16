@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22005E|fc=1,f=-2022
 test_cases:
 - expected_values:
-    COLORADO_FUEL_RATE: 6.8
-  response: 7E80562005E0088
-- expected_values:
-    COLORADO_FUEL_RATE: 8.55
-  response: 7E80562005E00AB
-- expected_values:
-    COLORADO_FUEL_RATE: 9.1
-  response: 7E80562005E00B6
-- expected_values:
-    COLORADO_FUEL_RATE: 9.15
-  response: 7E80562005E00B7
-- expected_values:
-    COLORADO_FUEL_RATE: 9.4
-  response: 7E80562005E00BC
-- expected_values:
-    COLORADO_FUEL_RATE: 9.6
-  response: 7E80562005E00C0
-- expected_values:
-    COLORADO_FUEL_RATE: 9.8
-  response: 7E80562005E00C4
-- expected_values:
-    COLORADO_FUEL_RATE: 10.8
-  response: 7E80562005E00D8
-- expected_values:
-    COLORADO_FUEL_RATE: 10.85
-  response: 7E80562005E00D9
+    COLORADO_FUEL_RATE: 1.8
+  response: 7E80562005E0024
 - expected_values:
     COLORADO_FUEL_RATE: 11.2
   response: 7E80562005E00E0

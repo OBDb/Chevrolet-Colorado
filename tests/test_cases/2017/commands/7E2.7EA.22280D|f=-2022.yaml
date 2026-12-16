@@ -1,20 +1,8 @@
 command_id: 7E2.7EA.22280D|f=-2022
 test_cases:
 - expected_values:
-    COLORADO_ATF_T_VAR_6: 50
-  response: 7EA0462280D5A
-- expected_values:
-    COLORADO_ATF_T_VAR_6: 51
-  response: 7EA0462280D5B
-- expected_values:
-    COLORADO_ATF_T_VAR_6: 52
-  response: 7EA0462280D5C
-- expected_values:
-    COLORADO_ATF_T_VAR_6: 53
-  response: 7EA0462280D5D
-- expected_values:
-    COLORADO_ATF_T_VAR_6: 54
-  response: 7EA0462280D5E
+    COLORADO_ATF_T_VAR_6: 44
+  response: 7EA0462280D54
 - expected_values:
     COLORADO_ATF_T_VAR_6: 55
   response: 7EA0462280D5F
