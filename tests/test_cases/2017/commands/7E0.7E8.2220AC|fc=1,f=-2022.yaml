@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2220AC|fc=1,f=-2022
+test_cases:
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 0.951
+  response: 7E8056220AC03B7
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 0.962
+  response: 7E8056220AC03C2
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 0.963
+  response: 7E8056220AC03C3
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 0.965
+  response: 7E8056220AC03C5
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 0.978
+  response: 7E8056220AC03D2
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 1.117
+  response: 7E8056220AC045D
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 1.167
+  response: 7E8056220AC048F
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 1.194
+  response: 7E8056220AC04AA
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 1.218
+  response: 7E8056220AC04C2
+- expected_values:
+    COLORADO_FUEL_INJECTION_C1: 1.224
+  response: 7E8056220AC04C8

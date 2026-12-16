@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22002F|fc=1,f=-2022
+test_cases:
+- expected_values:
+    COLORADO_FLI: 11.76471
+  response: 7E80462002F1E
+- expected_values:
+    COLORADO_FLI: 12.15686
+  response: 7E80462002F1F
+- expected_values:
+    COLORADO_FLI: 12.94118
+  response: 7E80462002F21
+- expected_values:
+    COLORADO_FLI: 13.72549
+  response: 7E80462002F23
+- expected_values:
+    COLORADO_FLI: 14.11765
+  response: 7E80462002F24
+- expected_values:
+    COLORADO_FLI: 14.5098
+  response: 7E80462002F25
+- expected_values:
+    COLORADO_FLI: 17.2549
+  response: 7E80462002F2C

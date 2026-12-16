@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221564|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_AC_HIGH_SIDE_P: 46.46
+  response: '7E80462156417'
+- expected_values:
+    COLORADO_AC_HIGH_SIDE_P: 48.48
+  response: '7E80462156418'

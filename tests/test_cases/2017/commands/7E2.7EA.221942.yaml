@@ -1,0 +1,26 @@
+command_id: 7E2.7EA.221942
+test_cases:
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA056219425382
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA056219425396
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA0562194253A1
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA0562194253C3
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA0562194253C5
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 20.75
+  response: 7EA0562194253DF
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 21
+  response: 7EA056219425453
+- expected_values:
+    COLORADO_OUTPUT_SHFT_SPD_V2: 21
+  response: 7EA05621942546E

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221630|f=-2022
+test_cases:
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -1.21875
+  response: 7E8056216307FB2
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -1.17188
+  response: 7E8056216307FB5
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -1.07812
+  response: 7E8056216307FBB
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.92188
+  response: 7E8056216307FC5
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.70312
+  response: 7E8056216307FD3
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.67188
+  response: 7E8056216307FD5
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.5625
+  response: 7E8056216307FDC
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.54688
+  response: 7E8056216307FDD
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.51562
+  response: 7E8056216307FDF
+- expected_values:
+    COLORADO_BALANCE_RATE_CYL_2: -0.28125
+  response: 7E8056216307FEE
