@@ -1,29 +1,11 @@
 command_id: 7E2.7EA.2219D4|f=-2022
 test_cases:
 - expected_values:
+    COLORADO_CLU_SLIP_C3_RING: 2943.25
+  response: 7EA056219D42DFD
+- expected_values:
+    COLORADO_CLU_SLIP_C3_RING: 3459.75
+  response: 7EA056219D4360F
+- expected_values:
     COLORADO_CLU_SLIP_C3_RING: 3594.75
   response: 7EA056219D4382B
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3602.5
-  response: 7EA056219D4384A
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3609.25
-  response: 7EA056219D43865
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3613.75
-  response: 7EA056219D43877
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3614
-  response: 7EA056219D43878
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3615
-  response: 7EA056219D4387C
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3626.25
-  response: 7EA056219D438A9
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3643.25
-  response: 7EA056219D438ED
-- expected_values:
-    COLORADO_CLU_SLIP_C3_RING: 3645.75
-  response: 7EA056219D438F7

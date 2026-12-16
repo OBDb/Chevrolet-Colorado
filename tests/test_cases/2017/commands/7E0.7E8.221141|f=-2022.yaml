@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     COLORADO_IGN_1_V: 14.1
   response: 7E8046211418D
+- expected_values:
+    COLORADO_IGN_1_V: 14.4
+  response: '7E80462114190'

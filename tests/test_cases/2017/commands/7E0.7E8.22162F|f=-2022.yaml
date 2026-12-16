@@ -4,29 +4,8 @@ test_cases:
     COLORADO_BALANCE_RATE_CYL_1: -1
   response: 7E80562162F7FC0
 - expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.84375
-  response: 7E80562162F7FCA
+    COLORADO_BALANCE_RATE_CYL_1: -0.01562
+  response: 7E80562162F7FFF
 - expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.82812
-  response: 7E80562162F7FCB
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.625
-  response: 7E80562162F7FD8
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.57812
-  response: 7E80562162F7FDB
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.34375
-  response: 7E80562162F7FEA
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: -0.15625
-  response: 7E80562162F7FF6
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: 0.09375
-  response: 7E80562162F8006
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: 0.25
-  response: 7E80562162F8010
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_1: 0.53125
-  response: 7E80562162F8022
+    COLORADO_BALANCE_RATE_CYL_1: 0
+  response: 7E80562162F8000

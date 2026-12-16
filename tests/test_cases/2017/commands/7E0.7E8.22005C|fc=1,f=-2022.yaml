@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22005C|fc=1,f=-2022
 test_cases:
 - expected_values:
+    COLORADO_EOT: 78
+  response: 7E80462005C76
+- expected_values:
+    COLORADO_EOT: 79
+  response: 7E80462005C77
+- expected_values:
+    COLORADO_EOT: 80
+  response: 7E80462005C78
+- expected_values:
     COLORADO_EOT: 83
   response: 7E80462005C7B
 - expected_values:

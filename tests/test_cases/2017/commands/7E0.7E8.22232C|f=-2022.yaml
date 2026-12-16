@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22232C|f=-2022
 test_cases:
 - expected_values:
+    COLORADO_AIR_TEMP_AMBIENT_2: -2
+  response: 7E80462232C26
+- expected_values:
+    COLORADO_AIR_TEMP_AMBIENT_2: -1
+  response: 7E80462232C27
+- expected_values:
+    COLORADO_AIR_TEMP_AMBIENT_2: 0
+  response: 7E80462232C28
+- expected_values:
     COLORADO_AIR_TEMP_AMBIENT_2: 5
   response: 7E80462232C2D
 - expected_values:

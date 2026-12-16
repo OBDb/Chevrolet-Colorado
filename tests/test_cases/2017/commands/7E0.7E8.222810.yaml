@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.222810
 test_cases:
 - expected_values:
-    COLORADO_THROTTLE_POS_CALC_V2: 18.03922
-  response: 7E8046228102E
-- expected_values:
-    COLORADO_THROTTLE_POS_CALC_V2: 20.78431
-  response: '7E80462281035'
-- expected_values:
-    COLORADO_THROTTLE_POS_CALC_V2: 22.35294
-  response: '7E80462281039'
-- expected_values:
-    COLORADO_THROTTLE_POS_CALC_V2: 23.52941
-  response: 7E8046228103C
-- expected_values:
-    COLORADO_THROTTLE_POS_CALC_V2: 25.4902
-  response: '7E80462281041'
+    COLORADO_THROTTLE_POS_CALC_V2: 3.52941
+  response: '7E80462281009'
 - expected_values:
     COLORADO_THROTTLE_POS_CALC_V2: 32.54902
   response: '7E80462281053'

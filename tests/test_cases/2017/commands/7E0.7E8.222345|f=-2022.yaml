@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.222345|f=-2022
 test_cases:
 - expected_values:
-    COLORADO_EOP: 284
-  response: '7E80462234547'
+    COLORADO_EOP: 260
+  response: '7E80462234541'
 - expected_values:
-    COLORADO_EOP: 296
-  response: 7E8046223454A
-- expected_values:
-    COLORADO_EOP: 304
-  response: 7E8046223454C
-- expected_values:
-    COLORADO_EOP: 308
-  response: 7E8046223454D
-- expected_values:
-    COLORADO_EOP: 316
-  response: 7E8046223454F
-- expected_values:
-    COLORADO_EOP: 320
-  response: '7E80462234550'
+    COLORADO_EOP: 324
+  response: '7E80462234551'

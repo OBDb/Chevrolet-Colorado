@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.221632|f=-2022
 test_cases:
 - expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 0.84375
-  response: '7E8056216328036'
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 0.85938
-  response: '7E8056216328037'
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.1875
-  response: 7E805621632804C
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.35938
-  response: '7E8056216328057'
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.39062
-  response: '7E8056216328059'
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.46875
-  response: 7E805621632805E
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.70312
-  response: 7E805621632806D
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.78125
-  response: '7E8056216328072'
-- expected_values:
-    COLORADO_BALANCE_RATE_CYL_4: 1.90625
-  response: 7E805621632807A
+    COLORADO_BALANCE_RATE_CYL_4: 0.46875
+  response: 7E805621632801E
 - expected_values:
     COLORADO_BALANCE_RATE_CYL_4: 1.96875
   response: 7E805621632807E
