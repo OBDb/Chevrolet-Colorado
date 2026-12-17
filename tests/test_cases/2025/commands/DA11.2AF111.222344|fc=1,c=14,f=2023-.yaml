@@ -1,0 +1,14 @@
+command_id: DA11.2AF111.222344|fc=1,c=14,f=2023-
+test_cases:
+- expected_values:
+    COLORADO_EOP_ABS_2: 236
+  response: 142AF111046223443B
+- expected_values:
+    COLORADO_EOP_ABS_2: 252
+  response: 142AF111046223443F
+- expected_values:
+    COLORADO_EOP_ABS_2: 264
+  response: 142AF1110462234442
+- expected_values:
+    COLORADO_EOP_ABS_2: 268
+  response: 142AF1110462234443
