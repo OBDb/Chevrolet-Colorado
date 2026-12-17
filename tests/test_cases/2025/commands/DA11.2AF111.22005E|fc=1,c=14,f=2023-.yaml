@@ -1,0 +1,14 @@
+command_id: DA11.2AF111.22005E|fc=1,c=14,f=2023-
+test_cases:
+- expected_values:
+    COLORADO_FUEL_RATE_DA11: 1.2
+  response: 142AF1110562005E0018
+- expected_values:
+    COLORADO_FUEL_RATE_DA11: 1.35
+  response: 142AF1110562005E001B
+- expected_values:
+    COLORADO_FUEL_RATE_DA11: 1.4
+  response: 142AF1110562005E001C
+- expected_values:
+    COLORADO_FUEL_RATE_DA11: 1.45
+  response: 142AF1110562005E001D

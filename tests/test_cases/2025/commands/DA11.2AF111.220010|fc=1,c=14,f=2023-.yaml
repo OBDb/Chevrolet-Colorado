@@ -1,0 +1,11 @@
+command_id: DA11.2AF111.220010|fc=1,c=14,f=2023-
+test_cases:
+- expected_values:
+    COLORADO_MAF_DA11: 3.58
+  response: 142AF111056200100166
+- expected_values:
+    COLORADO_MAF_DA11: 4.49
+  response: 142AF1110562001001C1
+- expected_values:
+    COLORADO_MAF_DA11: 5.68
+  response: 142AF111056200100238
