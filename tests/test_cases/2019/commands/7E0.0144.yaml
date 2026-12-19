@@ -29,4 +29,10 @@ test_cases:
     7E803410D45
 - expected_values:
     EQ_RAT: 1
+  response: |-
+    F
+
+    7E80441448000
+- expected_values:
+    EQ_RAT: 1
   response: "F\x0F8kF\x10~F\x11<qF\n\n7E80441448000"
