@@ -18,6 +18,13 @@ test_cases:
     RPM: 0
   response: 7E809410C0000018107E500
 - expected_values:
+    RPM: 868
+  response: |-
+    F
+
+
+    7E804410C0D90
+- expected_values:
     RPM: 808.75
   response: "F\x11:oF\n\n7E804410C0CA3"
 - expected_values:
