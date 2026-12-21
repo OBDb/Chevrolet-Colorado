@@ -7,6 +7,9 @@ test_cases:
     COLORADO_CURRENT_GEAR: 1
   response: 7EA04621B3004
 - expected_values:
+    COLORADO_CURRENT_GEAR: 2
+  response: 7EA04621B3005
+- expected_values:
     COLORADO_CURRENT_GEAR: 3
   response: 7EA04621B3006
 - expected_values:
