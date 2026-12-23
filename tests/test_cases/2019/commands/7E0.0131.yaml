@@ -29,3 +29,6 @@ test_cases:
 - expected_values:
     CLR_DIST: 10320
   response: '7E80441312850'
+- expected_values:
+    CLR_DIST: 545
+  response: "F\x11<qF\n\n7E80441310221"
