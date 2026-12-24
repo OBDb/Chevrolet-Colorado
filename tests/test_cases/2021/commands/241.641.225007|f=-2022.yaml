@@ -7,8 +7,8 @@ test_cases:
     COLORADO_TP_RR_241: 209
   response: 641056250070D10
 - expected_values:
-    COLORADO_TP_RR_241: 222.75
-  response: 641056250070DEC
+    COLORADO_TP_RR_241: 239.25
+  response: 641056250070EF4
 - expected_values:
     COLORADO_TP_RR_241: 247.5
   response: 641056250070F78
