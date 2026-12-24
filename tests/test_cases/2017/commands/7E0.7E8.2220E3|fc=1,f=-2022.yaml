@@ -4,8 +4,8 @@ test_cases:
     COLORADO_BP_ACT: 0
   response: 7E8056220E30000
 - expected_values:
-    COLORADO_BP_ACT: 10.21
-  response: 7E8056220E303FD
+    COLORADO_BP_ACT: 23.03
+  response: 7E8056220E308FF
 - expected_values:
     COLORADO_BP_ACT: 117.42
   response: 7E8056220E32DDE
