@@ -35,6 +35,12 @@ test_cases:
     SHRTFT1: 0
   response: 7E808410680018107E500
 - expected_values:
+    SHRTFT1: 2.34375
+  response: |-
+    F
+
+    7E803410683
+- expected_values:
     SHRTFT1: 0
   response: "F\x0F8kF\x10\nBF\x11BwF\n\n\n7E803410680"
 - expected_values:

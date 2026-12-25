@@ -47,6 +47,9 @@ test_cases:
     RPM: 795
   response: "F\x0FExF\x10)F\x114iF\n\n7E804410C0C6C"
 - expected_values:
+    RPM: 2011.75
+  response: "F\x10\n7E804410C1F6F"
+- expected_values:
     RPM: 749.25
   response: "F\x11:oF\n\n7E804410C0BB5"
 - expected_values:
