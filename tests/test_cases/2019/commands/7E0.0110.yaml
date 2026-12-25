@@ -30,6 +30,12 @@ test_cases:
     MAF: 135.85
   response: '7E80441103511'
 - expected_values:
+    MAF: 3.18
+  response: |-
+    F
+
+    7E8044110013E
+- expected_values:
     MAF: 3.58
   response: "F\n\x14\n7E80441100166"
 - expected_values:
