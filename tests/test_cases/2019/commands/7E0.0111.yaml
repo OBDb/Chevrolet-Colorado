@@ -42,3 +42,6 @@ test_cases:
     F
 
     7E80341113D
+- expected_values:
+    TP: 44.70588
+  response: "F\x0F4gF\x10\n7E803411172"
