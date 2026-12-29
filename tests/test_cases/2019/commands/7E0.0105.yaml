@@ -28,5 +28,8 @@ test_cases:
 
     7E803410583
 - expected_values:
+    ECT: 63
+  response: "F\x0F4gF\x10\n7E803410567"
+- expected_values:
     ECT: 71
   response: "F\x10rF\x11<qF/\x18kF\n\n7E80341056F"
